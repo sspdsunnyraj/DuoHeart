@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DuoHeart Preview</string>
+    <string name="launch_url">https://silent-presence-couple.dynamiccargo4.chatgpt.site/</string>
+    <string name="asset_statements" translatable="false">[{\&quot;relation\&quot;:[\&quot;delegate_permission/common.handle_all_urls\&quot;],\&quot;target\&quot;:{\&quot;namespace\&quot;:\&quot;web\&quot;,\&quot;site\&quot;:\&quot;https://silent-presence-couple.dynamiccargo4.chatgpt.site\&quot;}}]</string>
+    <color name="brand_background">#171523</color>
+</resources>

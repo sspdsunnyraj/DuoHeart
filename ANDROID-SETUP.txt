@@ -1,0 +1,6 @@
+DuoHeart by Tech15 - Android preview
+1. Extract this ZIP. Upload the CONTENTS at the root of your PRIVATE GitHub DuoHeart repository, including the .github and app folders.
+2. In GitHub Actions, select Build DuoHeart Preview APK > Run workflow > Run workflow.
+3. After a successful build, download the private artifact DuoHeart-Preview-APK, extract it and test DuoHeart-Preview.apk on Android.
+The APK loads the existing web app in the user's browser using Trusted Web Activity / Custom Tabs. It is not a standalone native rewrite. Until Digital Asset Links verifies a persistent production signing certificate, browser toolbar may appear. Debug signatures may change between runs; uninstall the previous preview if necessary. Do not distribute the debug APK publicly or upload it to the Play Store.
+When a custom or Firebase Hosting domain is live, replace launch_url and asset_statements and retest. Protect production signing keys outside the Git repository. Firebase accounts and rules remain unchanged. Android Google login, microphone, chat, games and install must be verified on real devices.
